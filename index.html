@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Mental Health Data Visualization Project</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Shehana, Kishan, Komalpreet, Harwinder" />
+    <meta
+      name="keywords"
+      content="Mental Health, D3.js, Data Visualization, Anxiety, Depression, Suicide, Spending, Disorders"
+    />
+    <meta
+      name="description"
+      content="A set of interactive D3.js visualizations exploring mental health indicators across countries, with filters, tooltips, and zoom."
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Mental Health Data Visualization Project</h1>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="overview.html">Overview</a>
+          <a href="depression.html">Depression Rates</a>
+          <a href="suicide.html">Suicide Trends</a>
+          <a href="spending.html">Mental Health Spending</a>
+          <a href="disorders.html">Disorder Distribution</a>
+        </nav>
+      </header>
+
+      <main>
+        <section>
+          <h2>About This Project</h2>
+          <p>
+            This site presents a small dashboard of D3.js charts to help explore
+            mental health indicators across countries. Use the navigation above
+            to switch between views. Each chart supports a
+            <strong>Year</strong> filter and hover tooltips.
+          </p>
+        </section>
+
+        <section>
+          <h3>What’s Included</h3>
+          <ul>
+            <li>
+              <strong>Overview:</strong> Scatter plot of Anxiety/Depression (%)
+              vs Suicide Rate (per 100k). Color shows Spending per Capita.
+            </li>
+            <li>
+              <strong>Depression Rates:</strong> Bar chart of Anxiety &
+              Depression by country.
+            </li>
+            <li>
+              <strong>Suicide Trends:</strong> Bar chart of Suicide Rate per
+              100k by country.
+            </li>
+            <li>
+              <strong>Mental Health Spending:</strong> Pie chart grouping
+              countries into Low / Medium / High spending bands.
+            </li>
+            <li>
+              <strong>Disorder Distribution:</strong> Donut chart aggregating
+              most common disorders using <code>d3.rollup</code>.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Dataset</h3>
+          <p>
+            All views read from <code>data/mental_health.csv</code> with the
+            following fields:
+          </p>
+          <ul>
+            <li><code>Entity</code> (Country), <code>Year</code></li>
+            <li>
+              <code>Anxiety_Depression_Percentage</code> (percent of population)
+            </li>
+            <li><code>Suicide_Rate_per_100k</code> (deaths per 100,000)</li>
+            <li>
+              <code>Mental_Health_Spending_Per_Capita</code> (USD estimate)
+            </li>
+            <li>
+              <code>Disorder</code> (most common disorder),
+              <code>Disorder_Percentage</code> (share)
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>How to Interact</h3>
+          <ul>
+            <li>Hover over bars/dots/slices for details.</li>
+            <li>Use the Year dropdown to filter the dataset.</li>
+            <li>On the Overview page, you can also zoom and pan.</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p>Group 6 Final Project - Mental Health Data Visualization</p>
+      </footer>
+    </div>
+
+    <script>
+      // simple active nav highlight
+      (function () {
+        const here = (
+          location.pathname.split("/").pop() || "index.html"
+        ).toLowerCase();
+        document.querySelectorAll("nav a").forEach((a) => {
+          if ((a.getAttribute("href") || "").toLowerCase() === here)
+            a.classList.add("active");
+        });
+      })();
+    </script>
+  </body>
+</html>

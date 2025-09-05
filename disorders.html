@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Disorder Distribution</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Shehana, Kishan, Komalpreet, Harwinder" />
+    <meta
+      name="keywords"
+      content="Mental Health, D3.js, Donut Chart, Disorders"
+    />
+    <meta
+      name="description"
+      content="Donut chart aggregating the most common mental health disorders across countries for the selected year."
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Disorder Distribution</h1>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="overview.html">Overview</a>
+          <a href="depression.html">Depression Rates</a>
+          <a href="suicide.html">Suicide Trends</a>
+          <a href="spending.html">Mental Health Spending</a>
+          <a href="disorders.html">Disorder Distribution</a>
+        </nav>
+      </header>
+
+      <main>
+        <p>
+          This view sums each country’s reported share for its most common
+          disorder (for the selected year). Hover slices to see totals.
+        </p>
+
+        <div class="select-container">
+          <label for="yearSelect">Year: </label>
+          <select id="yearSelect"></select>
+        </div>
+
+        <div class="chart-container">
+          <div id="disorders-chart"></div>
+          <div class="tooltip" id="tooltip"></div>
+        </div>
+
+        <section>
+          <h3>How to Use with Other Charts</h3>
+          <ul>
+            <li>
+              Compare disorder dominance with Anxiety/Depression levels and
+              Suicide rates.
+            </li>
+            <li>Use the same year on all pages for consistent comparisons.</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p>Group 6 Final Project - Mental Health Data Visualization</p>
+      </footer>
+    </div>
+
+    <script src="js/dataLoader.js"></script>
+    <script src="js/disorders.js"></script>
+    <script>
+      (function () {
+        const here = (
+          location.pathname.split("/").pop() || "index.html"
+        ).toLowerCase();
+        document.querySelectorAll("nav a").forEach((a) => {
+          if ((a.getAttribute("href") || "").toLowerCase() === here)
+            a.classList.add("active");
+        });
+      })();
+    </script>
+  </body>
+</html>

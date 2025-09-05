@@ -1,0 +1,61 @@
+Entity,Code,Year,Anxiety_Depression_Percentage,Suicide_Rate_per_100k,Mental_Health_Spending_Per_Capita,Disorder,Disorder_Percentage
+Albania,ALB,2020,12.33,5.4,50,Anxiety,40
+Algeria,DZA,2020,7.66,4.1,45,Depression,35
+Argentina,ARG,2020,35.32,12.8,70,Bipolar Disorder,15
+Australia,AUS,2020,27.26,11.0,150,Schizophrenia,10
+Austria,AUT,2020,15.34,7.2,120,Anxiety,30
+Brazil,BRA,2020,33.01,15.5,60,Depression,25
+Canada,CAN,2020,24.22,10.2,200,Bipolar Disorder,20
+China,CHN,2020,8.57,8.5,40,Schizophrenia,25
+Denmark,DNK,2020,18.34,9.1,180,Anxiety,35
+France,FRA,2020,26.82,14.3,130,Depression,30
+Germany,DEU,2020,19.29,9.8,140,Bipolar Disorder,20
+India,IND,2020,22.56,11.5,30,Schizophrenia,25
+Japan,JPN,2020,9.99,10.0,80,Anxiety,45
+Kenya,KEN,2020,32.25,13.2,25,Depression,20
+Netherlands,NLD,2020,23.51,6.9,160,Bipolar Disorder,15
+Norway,NOR,2020,22.68,7.5,210,Schizophrenia,20
+South Africa,ZAF,2020,18.59,14.0,35,Anxiety,40
+United Kingdom,GBR,2020,26.44,12.0,170,Depression,30
+United States,USA,2020,21.26,14.2,250,Bipolar Disorder,25
+Vietnam,VNM,2020,31.15,8.7,20,Schizophrenia,30
+Albania,ALB,2021,13.00,5.5,52,Anxiety,42
+Algeria,DZA,2021,7.90,4.2,46,Depression,36
+Argentina,ARG,2021,34.50,12.5,72,Bipolar Disorder,16
+Australia,AUS,2021,28.10,10.8,155,Schizophrenia,11
+Austria,AUT,2021,16.00,7.1,122,Anxiety,31
+Brazil,BRA,2021,32.80,15.2,62,Depression,26
+Canada,CAN,2021,25.00,10.0,205,Bipolar Disorder,21
+China,CHN,2021,8.80,8.4,42,Schizophrenia,26
+Denmark,DNK,2021,18.90,9.0,185,Anxiety,36
+France,FRA,2021,27.10,14.0,132,Depression,31
+Germany,DEU,2021,20.00,9.6,142,Bipolar Disorder,21
+India,IND,2021,23.00,11.3,32,Schizophrenia,26
+Japan,JPN,2021,10.20,9.9,82,Anxiety,46
+Kenya,KEN,2021,31.80,13.0,27,Depression,21
+Netherlands,NLD,2021,24.00,6.8,162,Bipolar Disorder,16
+Norway,NOR,2021,23.20,7.4,215,Schizophrenia,21
+South Africa,ZAF,2021,19.10,13.8,37,Anxiety,41
+United Kingdom,GBR,2021,27.00,11.8,172,Depression,31
+United States,USA,2021,21.80,14.0,255,Bipolar Disorder,26
+Vietnam,VNM,2021,30.90,8.6,22,Schizophrenia,31
+Albania,ALB,2022,13.40,5.3,54,Anxiety,43
+Algeria,DZA,2022,8.10,4.0,48,Depression,37
+Argentina,ARG,2022,34.00,12.2,75,Bipolar Disorder,17
+Australia,AUS,2022,28.50,10.5,158,Schizophrenia,12
+Austria,AUT,2022,16.50,6.9,125,Anxiety,32
+Brazil,BRA,2022,32.30,15.0,65,Depression,27
+Canada,CAN,2022,25.50,9.8,210,Bipolar Disorder,22
+China,CHN,2022,9.10,8.2,44,Schizophrenia,27
+Denmark,DNK,2022,19.30,8.8,188,Anxiety,37
+France,FRA,2022,27.50,13.8,135,Depression,32
+Germany,DEU,2022,20.50,9.4,145,Bipolar Disorder,22
+India,IND,2022,23.40,11.1,34,Schizophrenia,27
+Japan,JPN,2022,10.50,9.7,85,Anxiety,47
+Kenya,KEN,2022,31.20,12.7,29,Depression,22
+Netherlands,NLD,2022,24.50,6.7,165,Bipolar Disorder,17
+Norway,NOR,2022,23.60,7.2,220,Schizophrenia,22
+South Africa,ZAF,2022,19.50,13.5,40,Anxiety,42
+United Kingdom,GBR,2022,27.40,11.5,175,Depression,32
+United States,USA,2022,22.20,13.8,260,Bipolar Disorder,27
+Vietnam,VNM,2022,30.50,8.5,24,Schizophrenia,32

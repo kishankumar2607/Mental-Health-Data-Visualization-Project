@@ -1,0 +1,247 @@
+:root {
+  --bg: #f9f9f9;
+  --panel: #ffffff;
+  --text: #333;
+  --muted: #666;
+  --border: #e6e6e6;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --accent: #d62728;
+  --accent-600: #b71f20;
+  --accent-100: #fdecec;
+  --radius: 8px;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: "Noto Sans", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: 1.9rem;
+  margin-bottom: 24px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Nav */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 16px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: #fff;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease,
+    border-color 0.2s ease, transform 0.08s ease;
+}
+
+nav a:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+nav a.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  pointer-events: none;
+}
+
+/* Main panel */
+main {
+  background: var(--panel);
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  min-height: 400px;
+  border: 1px solid var(--border);
+}
+
+main > p,
+main > section p {
+  color: var(--muted);
+}
+
+/* Headings inside main */
+main h2 {
+  font-size: 1.35rem;
+  margin: 10px 0 8px;
+}
+
+main h3 {
+  font-size: 1.05rem;
+  margin: 18px 0 8px;
+  color: #222;
+}
+
+/* Lists */
+ul {
+  list-style: disc;
+  margin: 6px 0 14px 20px;
+}
+
+li + li {
+  margin-top: 4px;
+}
+
+.select-container {
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+}
+
+/* Controls (labels/selects) */
+label {
+  font-weight: 700;
+  margin-right: 8px;
+  color: #222;
+}
+
+select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-100);
+}
+
+/* Chart container wrapper */
+.chart-container {
+  max-width: 960px;
+  margin: 10px auto 0;
+  padding: 16px 10px;
+}
+
+/* Ensure embedded chart divs have breathing room */
+#overview-chart,
+#depression-chart,
+#suicide-chart,
+#spending-chart,
+#disorders-chart {
+  margin: 14px 0 6px;
+}
+
+/* Tooltip for D3 */
+.tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: #fff;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  font-size: 0.92rem;
+  border-radius: 6px;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  max-width: 280px;
+  z-index: 1000;
+}
+
+.tooltip strong {
+  color: #111;
+}
+
+.tooltip em {
+  color: var(--muted);
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  padding-bottom: 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* Bars & arcs */
+.bar {
+  fill: steelblue;
+  cursor: pointer;
+  transition: fill 0.15s ease;
+}
+
+.bar:hover {
+  fill: var(--accent);
+}
+
+.arc text {
+  opacity: 0;
+  transition: opacity 0.4s ease 0.8s;
+}
+
+.arc text.show {
+  opacity: 1;
+}
+
+svg text {
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+}
+
+.axis-title {
+  fill: #333;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .container {
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+  main {
+    padding: 18px;
+  }
+  nav a {
+    padding: 8px 12px;
+  }
+}
